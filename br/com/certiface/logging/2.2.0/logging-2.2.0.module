@@ -1,0 +1,180 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "br.com.certiface",
+    "module": "logging",
+    "version": "2.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "logging-2.2.0.aar",
+          "url": "logging-2.2.0.aar",
+          "size": 92552,
+          "sha512": "cd3470d7d11406357f79048353daf05709a4a04130f4926614f91eff2aaa2160eed8db9344a6860eac3fee2d8b2dabef36041c678124464c870674f398c26500",
+          "sha256": "72c4b03fb5e483053ea49db2be3d19829a96f437151b8c83f5182ad0d3cc23e5",
+          "sha1": "d929735032205724523a6bf94d2237c7b1cd3410",
+          "md5": "353dcd66ce8f7b318d22e2500fca3f50"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.14.0"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger",
+          "version": {
+            "requires": "2.57.1"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger-android",
+          "version": {
+            "requires": "2.57.1"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger-android-support",
+          "version": {
+            "requires": "2.57.1"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "br.com.certiface",
+          "module": "core",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "br.com.certiface",
+          "module": "utils",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "logging-2.2.0.aar",
+          "url": "logging-2.2.0.aar",
+          "size": 92552,
+          "sha512": "cd3470d7d11406357f79048353daf05709a4a04130f4926614f91eff2aaa2160eed8db9344a6860eac3fee2d8b2dabef36041c678124464c870674f398c26500",
+          "sha256": "72c4b03fb5e483053ea49db2be3d19829a96f437151b8c83f5182ad0d3cc23e5",
+          "sha1": "d929735032205724523a6bf94d2237c7b1cd3410",
+          "md5": "353dcd66ce8f7b318d22e2500fca3f50"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "logging-2.2.0-sources.jar",
+          "url": "logging-2.2.0-sources.jar",
+          "size": 28190,
+          "sha512": "74c5e65ac17c89a829d94df788eed482fb2dbbe8cea0ed5d18bc29e1a97674bddf8ac30976e31b99d8446a57107a12b8ab18353a7cb11913016a67689d1781de",
+          "sha256": "901ee3b2022c9adeb79cbdbc6ec4b9379ea9538316ef59d5806b0c5214905c8b",
+          "sha1": "53dbc1dfbdbc202534141fe66dbdb51a23df9c8d",
+          "md5": "1b176a8e064494458236d3b10ae1d84a"
+        }
+      ]
+    }
+  ]
+}
