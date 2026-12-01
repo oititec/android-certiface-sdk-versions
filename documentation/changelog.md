@@ -9,12 +9,9 @@
 Data: 01/12/2026
 
 ### Added
-- Handle location permissions before SHIELD initialization
-- SHIELD integration and payload decryption improvements
-- Implementação inicial da shield, pendente validação
-
-### Fixed
-- Escape spaces in changelog case patterns for bash
+* Handle location permissions before initialization
+* Remote customization Improvements
+* Architecture improvements
 
 ### [Versão 2.1.0](https://github.com/oititec/android-certiface-sdk-versions/releases/tag/2.1.0)
 
