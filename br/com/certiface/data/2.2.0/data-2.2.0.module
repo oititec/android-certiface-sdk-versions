@@ -1,0 +1,208 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "br.com.certiface",
+    "module": "data",
+    "version": "2.2.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "data-2.2.0.aar",
+          "url": "data-2.2.0.aar",
+          "size": 315554,
+          "sha512": "2176400efc6b1cfb64a5e4ff0ea8c233386f0cb25d146c0ff6b6c80dba46852e0b6b082b1dce4715618d4e51ebfb7c3e8952c12bbc92424508ffa4c34abeed08",
+          "sha256": "7d9fd02f0ab91275cc3410505a1d0fdd44d5e86295bcd01936bca4829e1ae314",
+          "sha1": "4dfbbb79fd02f29a12fd0f5f41b6547533456785",
+          "md5": "9005d1450601d6b0724e1afcf488b03a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "com.google.android.material",
+          "module": "material",
+          "version": {
+            "requires": "1.14.0"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger",
+          "version": {
+            "requires": "2.57.1"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger-android",
+          "version": {
+            "requires": "2.57.1"
+          }
+        },
+        {
+          "group": "com.google.dagger",
+          "module": "dagger-android-support",
+          "version": {
+            "requires": "2.57.1"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "retrofit",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.squareup.retrofit2",
+          "module": "converter-gson",
+          "version": {
+            "requires": "3.0.0"
+          }
+        },
+        {
+          "group": "com.google.code.gson",
+          "module": "gson",
+          "version": {
+            "requires": "2.14.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "logging-interceptor",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "br.com.certiface",
+          "module": "core",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "br.com.certiface",
+          "module": "domain",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "br.com.certiface",
+          "module": "remote",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "br.com.certiface",
+          "module": "network",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "br.com.certiface",
+          "module": "utils",
+          "version": {
+            "requires": "2.2.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "data-2.2.0.aar",
+          "url": "data-2.2.0.aar",
+          "size": 315554,
+          "sha512": "2176400efc6b1cfb64a5e4ff0ea8c233386f0cb25d146c0ff6b6c80dba46852e0b6b082b1dce4715618d4e51ebfb7c3e8952c12bbc92424508ffa4c34abeed08",
+          "sha256": "7d9fd02f0ab91275cc3410505a1d0fdd44d5e86295bcd01936bca4829e1ae314",
+          "sha1": "4dfbbb79fd02f29a12fd0f5f41b6547533456785",
+          "md5": "9005d1450601d6b0724e1afcf488b03a"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "data-2.2.0-sources.jar",
+          "url": "data-2.2.0-sources.jar",
+          "size": 64243,
+          "sha512": "6ee4ccc54106fc2ab804c7fbbd19e2cc8a2dafa96baa1b10c358f38e3bc2f4a0e85b2632214fd37438fd8b38b69856de4c4dd3d3cbbf69ae3e4e4ee9c12c57b3",
+          "sha256": "07cdb68414c5bd2b9a9b5a0275dfd7866b54e6328d29de4d5205a8faba46dc0b",
+          "sha1": "25754f26c2c29f873c12a9a39dcd2ed0365b7003",
+          "md5": "2339f5516ca10aa2246c6930e070ad4c"
+        }
+      ]
+    }
+  ]
+}
