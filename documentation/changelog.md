@@ -4,6 +4,13 @@
 
 # Changelog
 
+### [Versão 2.2.1](https://github.com/oititec/android-certiface-sdk-versions/releases/tag/2.2.1)
+
+Data: 27/12/2026
+
+### Changed
+- Fortface SDK updated to 1.25.1
+
 ### [Versão 2.2.0](https://github.com/oititec/android-certiface-sdk-versions/releases/tag/2.2.0)
 
 Data: 01/12/2026
